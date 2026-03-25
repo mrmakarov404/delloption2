@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  ============================================================
+  DELFOS SUPPLY — Site Institucional
+  Automação Industrial, Instrumentação e Controle
+  Santo André - SP
+  ============================================================
+  
+  SUGESTÕES DE DOMÍNIO (mais adequados que www.delfos.supply.com):
+  - delfossupply.com.br
+  - delfossupply.com
+  - delfosindustrial.com.br
+  - delfos.ind.br
+  
+  INSTRUÇÕES DE EDIÇÃO:
+  - Busque por "EDITAR:" para localizar pontos de personalização
+  - Busque por "SUBSTITUIR-IMAGEM:" para trocar imagens
+  - Todas as imagens visíveis estão em base64 ou SVG inline
+  ============================================================
+-->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: Title otimizado -->
+  <title>Delfos Supply | Automação Industrial em Santo André SP — Instrumentação, Inversores, Transmissores e Controle</title>
+
+  <!-- SEO: Meta Description -->
+  <meta name="description" content="Delfos Supply — Fornecedora de equipamentos de automação industrial, instrumentação e controle em Santo André SP. Inversores de frequência, transmissores, analisadores, disjuntores, contatores e mais. Atendimento técnico especializado para indústrias no ABC Paulista.">
+  <meta name="keywords" content="automação industrial Santo André, instrumentação industrial, inversores de frequência, transmissores de pressão, transmissores de vazão, analisadores de gases, fornecedor industrial ABC Paulista">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Delfos Supply">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Delfos Supply | Automação Industrial em Santo André SP">
+  <meta property="og:description" content="Equipamentos de automação industrial, instrumentação e controle. Inversores, transmissores, analisadores, disjuntores e contatores. Atendimento técnico em Santo André e ABC Paulista.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://delfossupply.com.br">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Delfos Supply">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Delfos Supply | Automação Industrial em Santo André SP">
+  <meta name="twitter:description" content="Fornecedora de equipamentos de automação industrial, instrumentação e controle em Santo André SP.">
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230f2a4a'/%3E%3Ctext x='16' y='21' text-anchor='middle' fill='white' font-size='14' font-weight='bold'%3ED%3C/text%3E%3C/svg%3E">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 50:'#e4e8ed', 100:'#bcc4d0', 200:'#929db2', 300:'#6b7a93', 400:'#4e6178', 500:'#344a62', 600:'#2d4158', 700:'#23354a', 800:'#1a2a3d', 900:'#111d2b', 950:'#0b1219' },
+            steel: { 50:'#f0f2f4', 100:'#dce0e5', 200:'#b8bfca', 300:'#8e99a8', 400:'#6b7889', 500:'#536270', 600:'#434f5b', 700:'#38424c', 800:'#2e363e', 900:'#252c33', 950:'#181d22' },
+            accent: { 400:'#6a9ec7', 500:'#5088b5', 600:'#3d709a' },
+          },
+          fontFamily: {
+            display: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            body: ['"DM Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    body { font-family: 'DM Sans', system-ui, sans-serif; overflow-x: hidden; }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #0b1219; }
+    ::-webkit-scrollbar-thumb { background: #23354a; border-radius: 3px; }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideRight {
+      from { opacity: 0; transform: translateX(-40px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes countUp {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .animate-on-scroll {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
+    .animate-on-scroll.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .animate-on-scroll.visible:nth-child(2) { transition-delay: 0.1s; }
+    .animate-on-scroll.visible:nth-child(3) { transition-delay: 0.2s; }
+    .animate-on-scroll.visible:nth-child(4) { transition-delay: 0.3s; }
+    .animate-on-scroll.visible:nth-child(5) { transition-delay: 0.4s; }
+    .animate-on-scroll.visible:nth-child(6) { transition-delay: 0.5s; }
+
+    /* Hero pattern */
+    .hero-pattern {
+      background-image: 
+        radial-gradient(circle at 20% 50%, rgba(52,74,98,0.12) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(80,136,181,0.05) 0%, transparent 40%),
+        radial-gradient(circle at 60% 80%, rgba(52,74,98,0.08) 0%, transparent 45%);
+    }
+
+    /* Grid pattern overlay */
+    .grid-overlay {
+      background-image: 
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* Card hover */
+    .product-card {
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 36px rgba(11,18,25,0.35);
+      border-color: rgba(80,136,181,0.3);
+    }
+
+    /* CTA pulse */
+    .cta-pulse {
+      position: relative;
+    }
+    .cta-pulse::after {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border-radius: inherit;
+      background: linear-gradient(135deg, #5088b5, #344a62);
+      opacity: 0;
+      z-index: -1;
+      transition: opacity 0.3s;
+    }
+    .cta-pulse:hover::after {
+      opacity: 0.4;
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 0.4; }
+      50% { transform: scale(1.05); opacity: 0.1; }
+    }
+
+    /* FAQ */
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+    .faq-answer.open {
+      max-height: 500px;
+    }
+
+    /* Mobile menu */
+    .mobile-menu {
+      transform: translateX(100%);
+      transition: transform 0.35s ease;
+    }
+    .mobile-menu.open {
+      transform: translateX(0);
+    }
+
+    /* Number counter */
+    .counter-value {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sector card */
+    .sector-card {
+      position: relative;
+      overflow: hidden;
+    }
+    .sector-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #5088b5, #3d709a);
+      transform: scaleX(0);
+      transition: transform 0.4s ease;
+    }
+    .sector-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    /* Header scroll */
+    .header-scrolled {
+      background: rgba(11,18,25,0.96) !important;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 1px 20px rgba(0,0,0,0.3);
+    }
+  </style>
+
+  <!-- Schema.org JSON-LD: LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Delfos Supply",
+    "description": "Fornecedora de equipamentos de automação industrial, instrumentação e controle em Santo André SP. Inversores de frequência, transmissores, analisadores, disjuntores, contatores.",
+    "url": "https://delfossupply.com.br",
+    "telephone": "+5511958445344",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Santo André",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Santo André" },
+      { "@type": "AdministrativeArea", "name": "ABC Paulista" }
+    ],
+    "knowsAbout": [
+      "Automação Industrial",
+      "Instrumentação de Processo",
+      "Inversores de Frequência",
+      "Transmissores Industriais",
+      "Analisadores de Gases",
+      "Proteção Elétrica"
+    ]
+  }
+  </script>
+
+  <!-- Schema.org JSON-LD: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O que a Delfos Supply fornece?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A Delfos Supply fornece equipamentos de automação industrial, instrumentação e controle para processos industriais, incluindo inversores de frequência, transmissores de pressão, vazão, nível, pH e temperatura, analisadores de gases e condutividade, relés, disjuntores e contatores."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Vocês trabalham com automação industrial?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. A Delfos Supply é especializada no fornecimento de equipamentos para automação industrial, incluindo inversores de frequência, relés, disjuntores, contatores e soluções para painéis elétricos e controle de processos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Vocês fornecem instrumentação para processos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. Fornecemos transmissores de vazão, pressão, nível, pH e temperatura, além de analisadores de gases, pH e condutividade em líquidos, para medição e monitoramento de processos industriais."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quais equipamentos industriais vocês comercializam?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Comercializamos inversores de frequência, relés, disjuntores, contatores, transmissores industriais (vazão, pressão, nível, pH, temperatura), analisadores de gases, pH e condutividade, e demais componentes para automação e proteção elétrica."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Atendem empresas em Santo André e região?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. Atendemos indústrias em Santo André, região do ABC Paulista e demais localidades. Nossa equipe está preparada para oferecer suporte técnico e comercial especializado."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Trabalham com transmissores e analisadores industriais?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. Fornecemos transmissores de vazão, pressão, nível, pH e temperatura, além de analisadores de gases, pH e condutividade em líquidos para aplicações industriais."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Vocês fornecem componentes elétricos industriais?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. Fornecemos disjuntores, contatores, relés e inversores de frequência para proteção elétrica e automação de painéis e processos industriais."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-navy-950 text-steel-100 font-body antialiased">
+
+  <!-- ============================================================
+       HEADER — Navegação fixa
+       ============================================================ -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-navy-950/80 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Logo with subtle backdrop for visibility -->
+        <a href="#inicio" class="flex items-center gap-3 group relative">
+          <div class="absolute -inset-2 rounded-xl bg-gradient-to-r from-white/[0.04] to-transparent"></div>
+          <img
+            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACDCAYAAAAK9xC1AAABCGlDQ1BJQ0MgUHJvZmlsZQAAeJxjYGA8wQAELAYMDLl5JUVB7k4KEZFRCuwPGBiBEAwSk4sLGHADoKpv1yBqL+viUYcLcKakFicD6Q9ArFIEtBxopAiQLZIOYWuA2EkQtg2IXV5SUAJkB4DYRSFBzkB2CpCtkY7ETkJiJxcUgdT3ANk2uTmlyQh3M/Ck5oUGA2kOIJZhKGYIYnBncAL5H6IkfxEDg8VXBgbmCQixpJkMDNtbGRgkbiHEVBYwMPC3MDBsO48QQ4RJQWJRIliIBYiZ0tIYGD4tZ2DgjWRgEL7AwMAVDQsIHG5TALvNnSEfCNMZchhSgSKeDHkMyQx6QJYRgwGDIYMZAKbWPz9HbOBQAAAodElEQVR42u19e3hcV3Xvb619Rg/LkvzMOyGGxImi0cxIFnHIDRAFQiCXXuAmFo+PksDNhULT2wAtUEgi6baFFMorwIXwDCHQIlHSFAINFMZtnNQJkmbOPERsiA0Oid0YO7bemjl7r/uH9jHH45mRbMuOrJz1ffPZmjlzZp+9f3u919pASCGFFFJIIYUUUkghhRRSSCGFFFJIIYUUUkghhRRSSCGFdAKIwik4Nurv71dH+53u7m4dzlxIIYUc8NSmZDJZt3bt2j82xjSJiJ5jHkVEFDNPrF69+p6zzz57MpzBP5ATTsH8qaenh/v6+szKlSvPFJG3EpEQHY49YwyY+bC/lVIgItm/f/8DACZFhIhIwhkNAXg8NAbgCJ2OmSEyiy0igg9QERHP80w4bSEAF4REhEXkMG7nc7zANYc+Fx+VIYUAXCgqBd98PwspBOBxkdbalNP/KnHCoFgOqWSjhlMwf+rt7RUAiEQi00RUNMaQiEgQbJW4YDWwhgAM6ajIGFOR+zHzIeBVAmZIIQCPi2ZmZlhEyAdaOX0vCMSQ+z2PASgiZMNmC4aC+vp6ATAvpS6o/zHzgiKxp6eHjyUkuJiIljr4gg7f43UA+4t9wQUXrFJKfZmZa4jIiAiVc0CXgNAUCoV37dix45m1a9fSlVdeqY9nLCLCRGQW4rlCK/gEUE9PDxORcV33HKXUK0ZGRu4lIh1cuPmCeGBggLu7u7WfTDA0NBQBUGOMEaXUnAaIzCIkUl9fv7y7u3t3EERWRJuj3QhEpNPpdJSIXkRE9x/tc4Uc8ARzPgB4+OGHlzc1NX2SmRMi8pBS6qOXXHLJvv7+fjVXZoq9BwW5TCaTWQ9gA4AriOiFAIo0DwXPAtARkb0AXKWUS0SpSy65ZF85jjafMWUymVeKyC1EtNoY89FEIvEDEVFEdEpl3PASBR8BwIoVKz5EROuNMU8yc7vW+rODg4MXd3d36yq6E1kOI0RkRkZGVufz+U35fP4LSqnPMvO7mPmC+YLPcjgSEQ/AaUT0RyLyEWPMl3O53O2pVOq/lYhTrsLRxXL1G5n5I5b77lVK/Vk+n28nIn2q6YRLjgP63C2Xy90MoBvAfhGJiIhHRPXGmIKIfCqRSPzcLrb4+lMQCOl0+jQA/5OIXsnMawEURGTa6nxMx2DaWk7oc7kIEdUZY0BE20Tk+21tbT/z7x8cV+CZajzPez8zv4aZDxhjyALcIaJpAH8ejUZ3nUrimJYY91NEpFOp1BuUUrcQ0QEAKvC5YWZFRPUick80Gr3bX+BNmzYJEZmdO3fWTU5ObtJavx7AGgATAIrMTJW409GQb6zY2LBYANVbQOaNMd+IxWKDgXGBiHQulzvDGHMrEUVF5CARBTmdBrAMwC7HcW5paWkZFxGcCoYJLTXOl06nNzLz34rIlM1G8bkE/EUhIjHGrADw4MzMzKc7OzsnASCVSl3qOM67iOgCY8wEgKKI8EK6T0qtZd8IsdxxmbWoH5iamvraZZddNgoA2Ww2DuDDdkOMlTMebV5iE4BH29raPuy/vdhBSEuE87FVzF/IzJ8REceKXK7yHU1EKwG4IvIVY8zlRNTNzJ6ITAE4zNk8l2hlZrHi1BfnxMwwxlBQXJcDYJBD2/82A/it4zjfKhQKTUR0ExGxFbPVdDxPRFYppb7X2tp653yMrRCAC+TrS6VSK5j5c8x8utXVOOiPq7DoGkC9NVwYwCQzy1yi1hefFmxKRByrh7E/pzZcpy0oPACGmUlrzdVAbUGsAdQBqLHjmfJdSKU+xlK3j91YK7TWdyYSiX9a7JYxLwXwJZNJh5lvBXCOXSwuXZgKcVlluco0gAlrrfIcwNOWCzVaTkVE9HsAeSLaAuBBAD9h5v8EsE1EDgKoAbDCGLPMglaXA54/RqvfFQCMGWPGfcMkeE0w1Gc57SE92BgzyszvcV33pUSke3p6OOSAJ4B6enr4yiuv5DVr1twC4I9E5FkRcRY6F8+3XomoVkTqAewTkRQRPaa13r5q1ao955133lS5727durWppqbmHMdxogAuY+ZLRKTOGDPBzJ4xRpWLoFR6hmqfBzaZEJEiImHmD7S2tub9coIQgAus9w0PD79YKfX/mPl3xphIkOPNBcR5XmOYWQFYTkS7ROQBEUnGYrH/Krchent7AQC9vb0ot+DZbLaFiF4DoMsY0yAi43YdaK6xzze7xkqGAjOvFJHtsVjsnYs1XHcqc0ASEQwNDdXX1NT8CTO/TkTGRMRYy/W4gAcAelZha7C64XcB3B+NRsf9DTAwMED5fF56e3srWpu+Y3xgYIA2bdpk/OtSqdT5Sqm3iUgXEU0B8IiIq42tku4X5IpWh/QALDfGTBDR38fj8S2L1S2zZNwwrutez8zvNLNm50zQT+YvavDfuXREItJE1CwiOWPMJxOJxM6Ab84c62L29PRwa2sr+dZpOp2+hpnfTUQNACZLRXI1AJYbe2Dcvwbw0VgstmMxJyssBQCSnWDjum4HgA8S0RoiOsxfVqo7lYKwZBGNXcT7C4XC5zo7O4vHC7xKnJGITCqVOj8SidwK4IXGmDFbR3wEZyv3/8Dz+U7tJmb+N8/zPpVIJCYWuytmyXBA392Qy+XOEJEeImoxxhz0F7MUhJUASESGmZuMMd+MxWLfCOqblYA0MDDAALBp06bgNb7YlWoOYX/c27dvb5qenv6/AGIAxohIVdP5SrJtjN1stVrrr7e3t397rnGHbpiF3kk2EB+NRveMjY29D8DPiGgFAKmkOwVdGSXi61uxWOwb/f39yueu5USpXWDxU7X8KIufNGDfM0Qk/r3KjVtEeP369aOFQuHDIrINQIOI6KCbpXSsQfARUZ11oPe1t7d/25aM0qkQD15yyQhBd0M6nX4HM78ZwPRcyQOBUNbPY7HYX1cTuUHOkslkTrdcq4WIzrBxZkNEo1rrp4kot3v37sw111wzUY0r+e/bJIgvMPNya5hQlTEbAPVEtIeI+qLR6K9PhejHkgZgUCx2d3frbDb7bhHpJqJRVAhj2YWsFZE9IvKeeDw+abmTlHFvCADk8/kLjTGbRORSEVlhEwy0Fbd+WpUSES0iu5VSPxeR78disWcrgdAHTzabfTGAjxHRZCXHuHWKOwD2e553S0dHx95TDXxLSgSXiDVZu3Yt2ejBU0SkKtXlBsSzQ0R3JhKJCWsclAVff3+/cl33Jq31ncaYq0UkQkQHbcRjQkQmjTGT1r93AMA4Ea0WkbcBuCudTl9FRKZcdMLPU2xra/sFgB+KSBPKRE0CzmZHKbWvo6Njr4jwqdj+jRcLx+rv71dWT2IRoWovX/+q9goYFDEbHz0EuBKd0ABYDuDfY7HYkE1GNeXAt3Xr1qaWlpa/I6K3AfCYeZSZ/aiDIiIOkogoO8dFInqWiBqVUrdnMpl39PX1mXLcbdOmTcY+5zdtiC9Srq2Hfc5pY8yFqVTq/N7eXtgkDD6al53L0jlmfy2WvAg+kZbao48+urquru4rRFQHQJfLSgmIsj+NxWI7SkNWvuFgHd4fJ6K2SiG/SoVJAStcmNmIyGqt9T3t7e1fLic2/fdc172BiN4B4IAFczkDptkY8w/t7e13nYprRM8l1/PF3KOPPro6Eol0KKUuVEqtsfHWip5/q+RPATBWvIrlZP5CEzOL1nodM58HoFBOmbe633IAD8disdvKxUv9yXdd91YiehUR7QMQmev5KsVsA9kuKz3P+1hHR8ePSxc4APrVjuN8hYgOVd9VWEPDzEOYTWA42vVvsPMVHOOEiDwNIL99+/bB7u5ufaJA6DyXXC+ZTDqrV69+m4i8FsAqANBaCzOb4OIF250Fnc+BBS3lDH5nqkIl8Pm6ohU5PwVAra2tVMqJbPXZq4noVQD2++CbK5xXLq4byFhhAGOO47x7ZGQkDWBPEPxEJPbv3w8PD/9CKXU1EY2W+jTt/8XOx8uCDMWG3ua1HMwswe/Y3ENmZt3S0rI9l8t9iYjSJ8LIOekA9Bf1iSeeaB4fH7+diC61FupBEYFfYxsEU3BSSwApNoUKwWZBFpwCgImIynFSy31rmHmP53lDACToSPb9aOl0uiESifyx1npSRJTfcq1SRKUSNyxJnSIi8pi5WWv9ViL6hIhQX1/foe/YzUAAHiaiq4NqYLmQojV2xJcslcDnb87ARq7UOMlXPV9kjPlEOp3+bCKR+GFpvcopBUDf6++67jnj4+N9RPRCEdnHzMpf3DLfOWKBS4FYuuMDnQiqZZAIM9dqrbcnEomJUhFjoxuamV9ujDkHwAFmVmWMmLJit/Sa0r/t844T0ctSqdR3iOipoFpiN4Mw8y+J6KBvjPj3KTMGLjcvcwCw7HwHkhpgjJmyG/n9ruuuJqJvLqReyCdL5PpKcyqVSgD4JGaTR5+1rhI/387YhzriZXUgY5MNKn5uC490JR2yZIcrItpuAUel1qi96AoR8Uo583z0v7k+ExFtjGlWSl0eAH2QQ+O+++77PRHttqJfqol7+/lh81M6V/78lV4TfM/MDtJYXRs2KnNAKXVDLpf74F133RUhIlMpurMYOCD19PRQa2urn4JkBgcHI5FI5Aal1NvtNTPGmNUWNGUtyHIczudywZ0c5Hx215J14ppqRpCd5F2VDKStW7c2EdEFAGbma7BVyrqpQp6ItAIYyOfzUk5Xvu6663YDuAizmdtUAdTCzLUiErE63RGqTKleWE5MB+fSn1/HcWDvZwC88SUveUlLLpf7eDQaHQkymGMRzScKgNLX13doIDZp9GoRWaO1/o5S6oCt25ghoolCoaAdx4HW+tADzyWOy71Pf1CCTjfGvIWIalC5iRCJSJGZf285npRYh1JfX3+miDRb65KOhvvNB3wWYEUiOjtQu+Hrr4e4sjFmry0nrdTpVwDUGmO2OY7zz0TkicgRbUM8z6s4hxZk8DyvkgRbTkS1xphaInqBMebtqVTKBZAkoqcWFQccHBxcxszn19TUxAF0iMi/jY2Nffryyy+fOln6ZjqdfhURnQdgpoJDlYjI01pPA7MZzAH9zy/lXGV1r3lzwGMgTUTNQ0NDy31DrIxVX5wj8mMA1Gmtf97a2vqzkzXHuVzuPM/z3pTJZJYx88MAft3a2vrU0RRBLRgAfbHluu45AD7AzGcAWGPrH1YvX778pa7rsnUliC30nmLmYinXmE89RDk3iO//A7DKGg4FPzv6WJpFEhGfyNa6ViwKgBrHcWqriPW5epwzgHFmfmMul4taXXlB+lQHrX1b8NSglBIR8Sw3vAjAaSJyOYAx13V/COCe+dagOAs4mQIAsVhs99DQ0G2O43jMvFxrfQEzXy0iV1q3xwRmg/QiIuyL3XJWWplE0cN0vXI6on1PA5gO+gorbZpqReee5xWVUicMgXbMLCIztbW1U1XEetVkHrv5NRE1G2OuCs7jUfgDy7NnfQQz0zYq00BEvxGRH2itH5mamtrd1NRU8I+imG8BlHMCdrUGcND+OQHgvwA8PDw8fKHjOO9k5g0icjCQsyZBgJXz+82Xm5QYGGU5X+A9ISKnWCwu90Ww74fzjQEi2ktEMycyJmolwrMXX3zxRHAjlzzbMqvbzgVCT0TGSud0oSScdUvVAxgXkS80Njb+cN26ddOLzg1TLrDd0dHxq7a2tg8A+L6IrLI6FVl/2KEXZlOmlDFGGWNU6efzefnPVY7zBTOfATg1NTWrS90wvgHV3Ny82xiz325UKSeejkfMWddHBMCuQFOioCvI3wirq4Tijth4xzJn83gJETUB+K9isfgX8Xj8e+vWrZsuTSBZFAAslxnsT240Gv281voLIrI84BDGc0G2gP2FFXyEvG7dumkRyQOoLed0XaAm5Ky1Hi7ni/RBKSJn2u4K9BzNk0dEjQCemJqaet+GDRt+nUwmHQAUzPo+lugIn8SHMESE/v5+1d7e3m+MuRNAo9VVTCkIq3GXBQIsWeuyJeh4LnPRg1VcOccDQhGRGhHZU1tb+3DpGHxukk6nzxSRs47GFbTA0swTkWYiegLABzdu3Livv79fdXV1eZhnn+znwg9Y8XksN1RE9M/ZbFYD+HObNTwFgAM9745woPo64VEuOlXywWmtZ4joguHh4bVEtDeokwZEXiqXyw2LSDsRjZdLizoOXbkZwLdbWlrG/Bh5wBXE1kXTZrnPgWq/vYDVev6/s12VZsW/y8y3R6NRP5t7wRISnhPZ5xcQtbW1/cAYc6ttXbvS1sbW2I1xSBe0FWLKvh8p86oBUFvm5VTbpbaAe6VS6iWBRT9Evb29ZNtb3GUjFmohdj1mIzDLAOwoFArfFxEq5cCBv19qrfqqR8L6OrM/Z8H58/9f6VXyPceqHM3MXE9EPywUCh+IRqP7T0RK1nOakBooxGkgolcAeAkRnUlEyzCbIu+nS836GbT2mLlYJqIxXbIryYq4RlvlVlZ/spNZT0S/jEajf16Ok/hjTKVSb2Dm94nIfpuqRNWSD6qBj5nZGFMjIu9LJBK50oW1LT4kl8udA+CL1Wqa7ZgdIppcCJ2UiApEdICItmmt/y0ej2eDft6FxsBz2iU/0O52AsC/APiXXC5XU19fXz8zM+OMjY0dulYpRU1NTYXR0dEjYkUbNmwoIJCQunnzZt68ebO5/vrrzxaRz2G2++gRVqT97SkArdlsdkMsFhsszXnzg+7t7e33ua67hplvsEkU5mgliA3q11gH7sfi8XiuVPQCs6lYdmO+QSm13NaclKsTNkS0nIi+PTMzcz8zU7FYPGYUNjY2gogKLS0t4z6n9zfDieqssCiq4vwqtoXuPEBEks1m+4jopSIyZkVMuUVcZozJxePx9yLQGb8cJ3Rd9y1E5CdUTFoOzOUMpUDDSmPH00hEzwL4ZFtb28PlEjz9CIKNKH2pGne1EsKpqan5Xy0tLU8v5JoE2xafyLVfFEVJfnG3XSyaqyip9FVuI23evFn19/crZn40eLZv0IK2/2cAE0qpRDabvdbneOW4dU9PD8fj8e94nvcXALYTUbNVF/zMGh18+b5GEWmyOt/PJycn39PW1vZwpSo2PyubiN5lHdC6kvQAUEdEO/fs2fPMfIq5jmI+4btXTvjaY4mS7Vrqua77MgB9RDRWrmuWz6WsT9AzxvxpPB7/3VwF5CLCmUymi4iuMcZcZAvJnZI0sSJmewmmtdY/bm9vTwfvUS4qQkQ6k8lcS0QfsBEjVcWtVQfgiba2tndXu+9iJmcJAo8GBgbYgq8DwP+xeh5VEmd+mImIGojow7lc7hbMNig/QvH2OaFd6J8B+FkmkzldRNYR0ZmY7ZyqARwgoqemp6d3dnZ2Hgz69ioVpRORHh4evlBE/lREJqpJKCv2pwFckMlkegqFwieIaDLsjPAcktWfBIBks9k/IqKbjTFi8/6qJib4nQ1sQP+n8Xj8b0WEent7qVJgfb71EXMdyeWDZnh4eK3jOJ/BbDf8ecWgLSdsEpFtRPQ3bW1tT55KIFxyxzQkk0ln1apVNwN4PTOPW4cqz7fraKBB0YOPP/74x/1uBdUWNNiEssSXJ3MAlHzHbi6XO88Y89cAzgIweTQOb78hJTOPAvhUNBrdcqKt1xCAZcBnGwV9CMAGInp2PicaVchB1CKyAsBjU1NTd2zcuHGfiHCltrvH4wMFgEwm0ykif2WD/YfAV6kvYIkR5edGahGpAVCjtb63vb19ztZyIQAXkPL5/EZjzF/YTJvxSh1Sq7oEAomu1vpsBLBHRL4Yj8cfmo84PRp3kz16660A3mQLqYqVzjapdjRDSXNyAbCCiJITExOfvOyyy0bDDqkn0ODI5/ORYrG4yRY7eQBmgs0d5zimoSIQA47jWhGJAHiIiO6NRqO/DnKxYJ9oC0z/s0Nz7DeqDILWdd2XMvNbAVwkImP2uzQXp56vw1sp1Qxgp4j8XVtb2zbf3RUCcIHFrl3IT4vI72xy5xHGxnxAWC7NP5C4KpjN3JkUkS3GmH/1PC/X2dlZPJoxp1KpFUqpFwN4jYgk/FOZ5uqGeoybs8jMa0QkG4/H37NYueAp64bp7u7WPT09XCwWh2pra38qIpeJyGi5aMd8FrdKNZvfg3rUJka8Sil1lVJql+u6OSLKicgurfV+Y8zEjh07vEsuuQSe50Ucx2nUWq8FsI6I4iISBXCadfn4BwouOPhsAkVERMaNMV8GZhMrsDCJFCEHDIpgIhLbX/mzAM45WgvSx5+diznng5m1MYZtw6Ba68ietr7GSes/hM10Xg6gHvZ0dXsqUwEVwnflXCxBvfMoAKhtlOaOaDT6r4v1kJolYYQEslXOB3CnUsqxBgRVsh6DX7eRiwYLjuJc4C2pKfFvzJhNbeLAnIptn+Z3GSBbt0zz4WBEZLTWDbbKb96byrpkVhljvplIJL622H2Cp3yH1EC2ym+UUh8jolpb3CSlOmAZrhexnQT+wx5y02y5h8zjrA7yG1PaGKoWkaKIFESkAKBoneBkddN5HXJtf59t298sgG2Wm+m5NoYtSlohIskA+BZ1aG7JHdOQz+c3GWP+zKZMVeoJrZl5meUsfx+Pxx9KpVJnO45zM4CXGGOmiWgG9sjWeXDDisZMtfNIyohbEZFGZp7UWt+bSCT+cXBwMFJXV/d+Y8y1tg1w2XWzEZF6IvotgFtaW1snFqvluyQBGLSMc7nce0Xk9X4n03L6EYAntNZ/k0gkdgaPNM1ms9eIyA1EdDZmyw+9ckA8mjPpqhlCPvAALLNdwrZqrb9ix3XIcnVd98323OAZW6fBJaqEYmYPwM3RaHTXqZKYsKSSEWx/Zd68efPnVq1adTYRdYjImLKl/La92Upm/o/R0dG/u+KKKw7VYgQSBR584okntk5OTm4C8FoiWmldJTNBPS4IqGrdUCsz7NkQoYg0zH6VH9da/0M8Hv8PfzMFxkVE9A+5XO5JY8xfGmMabJjRXz/BbGuO3ng8vqtckmvIAU+yZWwPsP48M58mIpPWmdxgjPlOe3v7l4MGTDmjBgCGhobOchznvwN4OYCzrXEw7XOgauGxCgA0NJvPX2OMqRORKRHJMPMDjz/++BZbsEXlRKfP3e0hhx8RkQuJ6KBNSl1ljPlqIpG4Z7EfUL3kARgEUTqdXu84zqfsQdHTIvL5WCz2o0qLHAQxApnRtmblMgAvY+YWEVklItPz1QsDtIyIZpj5KREZMsb8PB6PbysH/moqRjqdblBK/SURvdwC7t+j0ehtAaNDQgAuEn0wm81eKSI3RCKRO1paWrYdjVsieOCN/14qlVpBRFcx8zsrpXmV6Wnj1wD/UGv9YxH5rR9FKQX7fDeX1QtvEpF2x3E+GI1GxxdzzPd5B8CgOJ4vh5kLiMBsBGbLli2Nzc3N9wCo8etnyxkdJQcKyvj4+A2XX375fn+D5PN5ORYHcQWg0anE+ZakEVLGwjzUtDuQxXxM9wGg/UNdhoeHV8G2zK3k2ytnGTc2Njb09PQcsHl6+nieKwjEU5HzHZonLHHyF2ahQlFEJJFIRB3L3HmeZxYyJBbo4iCn6voseQCeCLIRDlTrmB9SCMCTCchwEkIAnnTRXlXfCyk0Qk787g2BF3LAUPSGAHxe0onsnh8CMKSQQh1w0ZO2PWKOMErKHSNxKvvqQgAuPuODMFt7a+aykP2/ichUO5PkeetNCKfgqOdLdu3aVT8+Pv46Y0wdbPx1jiwYJqKJSCRy//r162fCaQwppJADntpUrollJdq0aRMGBgZwKrVNCymkkEIKKaSQQgoppJBCCimkkEIKKaQTSdUOTznW+/X09HDJe+wXGJV+ttDPYn+Hj+cZFnhMYQLKsU7cQiziyQJCuYU+3s20FMlZZCCjoaGh1cViUTU0NACYDfyvXLlylIgmgT+cpTbXvfzrhoeHX+44zsWxWOwuvy54ZGTkMs/z3khEEWa+r7W19WcL2cTRlkmawcHBZUT0AsdxHKXUXiLa81zNKxFJJpNZqbX+3xMTE1+84oorxhZDOaezWIBHRJLP5xscx/mMUoox22wcxhh+5plnalOp1A4AX25vb/9NycRRf3//IW7jNwP3z1wD8AIRuRTAXQMDAzQ0NHRWoVC4XSn1TWZ+ulAozACzZ7QFw2vlisb9puSB3zJljncl2wH/LcaYN4jIpK3dXZbL5fbOzMx8fMOGDbtssTuVhudKuzHY8z4AQILnGZf+tj1c0PT29lJvby8NDAwAwGHhP8dx6gBcsWrVqq+JCG3evFlhtrH7YeTf63mTQhY4nr4hnU5/f2hoqDOZTC7fvn1709atW5vS6fT6dDr9oWw2+9N8Pt/uL0wlcSYih8A0NDT0Jtd17/Q/y2Qyna7rfr2UW1biokfzHP5vDg8PX51Op3+Uy+USyWTS6e/vV8PDw2uHh4dvymazL1roeZuvOpDL5c7IZDLfGRkZWV3lHvS844CHPT2RLFu2bGzDhg3jgbdHAdyRyWR+p7XuTafTb4nH4z5n4Vwudy2AS5h52vO8JBFlk8kk2V1P/pkhmUzmWqXUVZ7nNaTT6T/B7DnC98Xj8d9t3769aWZm5loieoGIjAL4SVtb2xO+aBYRymazrzDGxJVSJCJPFAqFhzo7O3+PkrYYSqlrROR70Wg0nUwmHctN9gL4qn+N67rnMPPGaDT6/WB3g2w2e64xpj0ej/+L5cQbjTFGaz1CRNcT0VmO4zzled4P7GE8RETiuu7rlFIPFQqF1Y7jvFprXUdEmUQi8WAwb9EY40xOTk5lMpkNRLSGiB4skSgyPDz8OmbOlPYoPBG0KC2i6elpx29ta/9lEeFYLHav1nrCGPNKIpLBwcHmVCr1Rc/zXiMie7XWMMb89fDw8A1dXV1eYNIBAFprzxgzObvxZVpEZiYnJ4vpdHr95OTk3VrrDgB7jDHLtdZ3ZrPZN/rgS6VSHzLG3CAioyKyX0SuiUQiry3HRURkl1Lqqkwms7Krq8sLtNJwksmkv+nXGWNu9DmOL16VUi8kojf799Jav9gYczOAO0TkPBF52hjTaoz5ejqdXu8fcQvgdcaYWx3Hea/nedqe7P7WXC73mV27dtUHN/jY2JhRSk0T0ft27ty5wmZvKxEh13UvUkrdNDMzM/q85IDGGFh2IP6/AMQXb8ycJ6JLANwfiUTeD2B3PB7v9b//yCOP3NvY2PjVXC73i2g0OqKUImOMAEB7e/tPUqnUM47jvCcej9/ti82LLrroThF5IJFIfM2/Ty6Xe8AYc2c6nX7Mdd1nmPmqxsbG61/0ohf5bXK/nsvlauyiGl8vs5zyW8y83hjzLdd1h0TkF47jDJYYIUVmPlj6/FrrIhGNBsC8X0QuNsa8t6Oj4xH//VQq9S5mvi2ZTL69q6vLM8ZMM/PZNTU1N8VisTH73btzudzd+/bteweAL9h+2GhsbFze2tqaT6fTvzxw4MAbAHxjaGiIOzs7dTab3URED27cuHHfyWh0eUr5hHzr0nYOZaVUgoi2DA4OXvzYY49F0+l01HGcFcaYJ7XWr7KA5sDpRVxTU9MoItzf36/6+/vV+vXrO5k5sn379rt7eno4mUw6g4ODkWg0OqK1fgzAq+Px+CQz756YmPgr13UvGxoaOgsAotFooVR9ICKJxWLPtra23myM+RsROUhErzfGfCWTydy2ZcuWRnstBY8TC94m2NuaiBqZebCjo+ORZDLpJJNJp6enhxsaGu5WSjWceeaZF9iNudwY872WlpaxXC5Xk8vlaohI23NCrgBme9P4HNd2ee0nolf/6Ec/qt2wYYM3PDy8VmsdA/A9f0M97zhgNWWbiCSdTp9PRP/+5JNP1mqtISJXK6VMTU2NCZyIbjzP22kXxvgimIhMNps1Qeswk8ms8Txvv9+dlIi8np4eR0SU67q7lVJnWB3rwyLyJqXU2yORSGM6nR43xnyho6PDLdcGzv7eVgBbrS53odb6jqamppsBfIyIuFgsSlDpFxFKp9OHFbzbLvz7A0fDagDU19c3k8lkRmdmZtYCeByAKKWetZa63rRpk1gj6hmlVKS/v185jsMiompqarSVMP+ZzWbfdf7557+SiB4YGhq6zhizPRqN7jlZPaYXHQBtbYXvsKXA4upMJrNBRC7wPK/v3HPPnd63b9+MiHyno6PDrXS/QqFwxJELwWq16enp30YikdN37txZR0TTyWTS2bt3rxCRTqVSF3ielweAeDz+OwB/b6310wBcp5T6UC6Xu4GICkFDJHjAzNDQkKqrq6PW1tZfZTKZLwJ4pxW1k/aYB23PvFNEpF3XXR1srG6MKYrIObYCj/yT4Lds2dKotV6llHoqwDnPISKTTCadoaEh7uvrK15//fXnA5ju7u7WIyMjXqFQ8BzHObShM5nMfVrr/zE4OPiTSCTycgAfO5mW8KITwcYY0VpPW3GmiUiSyWRdJpO5FsAnAHx1w4YNT1tQ3q+U6slms+f639+6dWtTNpu9bnBwcJkFtODwxo3CzD5A6IEHHhhxHGfn2NjYbYODg5Guri7PdlZ9LTNfpLX+QSaTWem67it8AyKRSDzjed4WEVnW1NSkgqC2/QM/7Lruy4jIdHZ2FqPRaGFwcDCitX6N1nrEAv8Jx3GWua77OiISe80aInoLM08G5mNKKRXN5XJvtnPiAUBzc/P7mfmptra2nfZ3x5j5La7rtnV1dXmdnZ3FdDp9mj19/ceBzaeDHHd8fPxBz/McpdRtRPR0LBbL2LLSk9L2YVFxQMdxqFgsRhzH+YjrumO2jJG01quMMY5S6o5YLPaTwGHM92YymVVa68+7rjsCYMYYczGA7aeddtqP7G0jzFwXdEMw8yGrsK+vT2688cbbR0dHP6qU+mY6nd4BYCWAM4mor7Ozc/fjjz++rlAo3LRixYo/dl33N0TkAIgaY+4577zzpvzml/4J69ddd90IgJuz2eyNAJ607dzWE9HB6enpj/pnz2Wz2c8BeJ/rulcR0YzWuhHAr4jodJ+jRiKRBhF5xBhzYS6X+4qIPO153gu01qK1/khAVLPW+iFjzJ/lcrlJz/NmAKwXkS2xWOwf7bNHlFKNPvg2b96surq6plKp1L8S0a3W2vYt8pNSv7Ko4pIiorLZbCuABiIix3HgeR4B2B+NRrf5ixyMggCQbDZ7roi0iYgzMzOz7dJLL90WsGbPEJGVbW1tv7Q630ql1Fmtra35YOTC+uY6mPl8Y8zBYrH4n52dnZO+LmSt5biInGX1sKwVy2Vb427fvr12enq6A8C5xhhi5l/HYrGhgLiEdSWdWVNT0+E4DhUKhcc8z3t22bJlF333u98d6evrM67rvscYc0Z7e/vt+Xx+o4icbozZ29bWtjXoP0yn03cT0deLxeJgbW3tFQBqisXito6Ojl/5YxocHFxWV1e3fnp6Ot/Z2Vn0fZyZTGaD1vr9kUjkxtbW1iIzS9h6pIpHf65oxdEG/Ctd79+7WsRlvuMs951qkRbf7ZROp9+dTqfvKMcsgvdKp9PfsGrKvMaYTqdP86M0mUzmq67rvjn4u8/bSEi5xevt7UVfX5+U00t8R7HvyM3n84ddV9qFvlxX+oCjmP3DpRE4jNB39vrx20px4MD9jP87gevFupCk0tgDbo9DsVyllK9fiog4AwMDYu8lJZY3eZ4nNqHD2bFjhymdCwBIJpNOV1eXJyLdK1eu7FyzZg2MMbuVUv/ku7me76E4cwzfkUo6i+/IrvT3Ufy2HE1IqtrvzGPsEvDX/ePU1FStvdardJ+ZmZlbPc87aO/nVfptP0J04MCBLzU3N6+PRCLU1taWD+VrSCGFtDid8PPRaY8l2bWnp4dPZEZ4SCGFFFJIIYUUUkghhRRSSCGFFFJIi4b+Pz4UCw/OKUorAAAAAElFTkSuQmCC"
+            alt="Delfos Supply - Automação Industrial"
+            class="relative h-11 w-auto drop-shadow-[0_0_8px_rgba(255,255,255,0.08)] group-hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.12)] transition-all"
+          >
+        </a>
+
+        <!-- Nav desktop -->
+        <nav class="hidden lg:flex items-center gap-8" aria-label="Navegação principal">
+          <a href="#inicio" class="text-sm font-medium text-steel-300 hover:text-white transition-colors">Início</a>
+          <a href="#sobre" class="text-sm font-medium text-steel-300 hover:text-white transition-colors">Sobre</a>
+          <a href="#produtos" class="text-sm font-medium text-steel-300 hover:text-white transition-colors">Produtos</a>
+          <a href="#diferenciais" class="text-sm font-medium text-steel-300 hover:text-white transition-colors">Diferenciais</a>
+          <a href="#setores" class="text-sm font-medium text-steel-300 hover:text-white transition-colors">Setores</a>
+          <a href="#faq" class="text-sm font-medium text-steel-300 hover:text-white transition-colors">FAQ</a>
+          <a href="#contato" class="text-sm font-medium text-steel-300 hover:text-white transition-colors">Contato</a>
+        </nav>
+
+        <!-- CTA + Hamburger -->
+        <div class="flex items-center gap-4">
+          <a href="https://wa.me/5511958445344?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 bg-accent-500 hover:bg-accent-600 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-all cta-pulse">
+            <!-- WhatsApp icon -->
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Solicitar Orçamento
+          </a>
+
+          <!-- Mobile menu button -->
+          <button id="menu-toggle" class="lg:hidden text-steel-300 hover:text-white p-2" aria-label="Abrir menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="mobile-menu fixed inset-y-0 right-0 w-72 bg-navy-950 shadow-2xl z-50 lg:hidden">
+      <div class="p-6">
+        <button id="menu-close" class="absolute top-5 right-5 text-steel-400 hover:text-white" aria-label="Fechar menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <nav class="flex flex-col gap-5 mt-12">
+          <a href="#inicio" class="text-steel-200 hover:text-white text-lg font-medium mobile-link">Início</a>
+          <a href="#sobre" class="text-steel-200 hover:text-white text-lg font-medium mobile-link">Sobre</a>
+          <a href="#produtos" class="text-steel-200 hover:text-white text-lg font-medium mobile-link">Produtos</a>
+          <a href="#diferenciais" class="text-steel-200 hover:text-white text-lg font-medium mobile-link">Diferenciais</a>
+          <a href="#setores" class="text-steel-200 hover:text-white text-lg font-medium mobile-link">Setores</a>
+          <a href="#faq" class="text-steel-200 hover:text-white text-lg font-medium mobile-link">FAQ</a>
+          <a href="#contato" class="text-steel-200 hover:text-white text-lg font-medium mobile-link">Contato</a>
+          <a href="https://wa.me/5511958445344?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="mt-4 flex items-center justify-center gap-2 bg-accent-500 text-white font-semibold px-5 py-3 rounded-lg">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section id="inicio" class="relative min-h-screen flex items-center hero-pattern overflow-hidden">
+    <!-- Grid overlay -->
+    <div class="absolute inset-0 grid-overlay"></div>
+    
+    <!-- Decorative elements -->
+    <div class="absolute top-1/4 right-0 w-96 h-96 bg-navy-600/10 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 left-1/4 w-64 h-64 bg-accent-500/5 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-40">
+      <div class="max-w-3xl">
+        
+        <!-- Text -->
+        <div style="animation: slideRight 0.8s ease-out both;">
+          <div class="inline-flex items-center gap-2 bg-navy-800/60 border border-navy-700/50 text-accent-400 text-xs font-semibold px-4 py-1.5 rounded-full mb-6 tracking-wider uppercase">
+            <!-- Gear icon -->
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Automação &amp; Instrumentação Industrial
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+            Soluções em<br>
+            <span class="text-accent-400">Automação Industrial</span><br>
+            para sua Operação
+          </h1>
+
+          <p class="text-lg text-steel-300 max-w-xl mb-8 leading-relaxed">
+            Fornecimento técnico de inversores de frequência, transmissores, analisadores e componentes elétricos para processos industriais. Atendimento especializado em Santo André e região do ABC Paulista.
+          </p>
+
+          <div class="flex flex-wrap gap-4">
+            <a href="https://wa.me/5511958445344?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-accent-500 hover:bg-accent-600 text-white font-semibold px-7 py-3.5 rounded-lg transition-all shadow-lg shadow-accent-500/10 cta-pulse">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Solicitar Orçamento
+            </a>
+            <a href="#produtos" class="inline-flex items-center gap-2 border border-steel-600 hover:border-steel-400 text-steel-200 hover:text-white font-semibold px-7 py-3.5 rounded-lg transition-all">              Conheça Nossos Produtos
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-steel-500" style="animation: fadeIn 1.5s ease-out both 1s;">
+      <span class="text-xs uppercase tracking-widest">Saiba mais</span>
+      <svg class="w-5 h-5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SOBRE A EMPRESA
+       ============================================================ -->
+  <section id="sobre" class="py-24 bg-navy-950 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-navy-900/30 to-transparent h-32"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        
+        <!-- Text -->
+        <div class="animate-on-scroll">
+          <p class="text-accent-400 text-sm font-semibold uppercase tracking-wider mb-3">Sobre a Delfos Supply</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white mb-6">Fornecimento técnico para a <span class="text-accent-400">indústria</span></h2>
+          <p class="text-steel-300 leading-relaxed mb-5">
+            A Delfos Supply é uma empresa especializada no fornecimento de equipamentos de automação industrial, instrumentação e controle para processos industriais. Atuamos com foco em precisão, confiabilidade e desempenho, atendendo indústrias em Santo André, ABC Paulista e demais regiões.
+          </p>
+          <p class="text-steel-300 leading-relaxed mb-8">
+            Nossa linha de produtos inclui inversores de frequência, transmissores de variáveis de processo, analisadores industriais, componentes de proteção elétrica e soluções para medição, monitoramento e controle. Cada solução é selecionada para atender às exigências técnicas mais rigorosas do mercado industrial.
+          </p>
+
+          <div class="grid grid-cols-2 gap-6">
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <div>
+                <p class="text-white font-semibold text-sm">Confiabilidade</p>
+                <p class="text-steel-400 text-xs mt-1">Produtos selecionados para alta performance</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <div>
+                <p class="text-white font-semibold text-sm">Agilidade</p>
+                <p class="text-steel-400 text-xs mt-1">Resposta rápida e suporte técnico direto</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+              </div>
+              <div>
+                <p class="text-white font-semibold text-sm">Expertise Técnica</p>
+                <p class="text-steel-400 text-xs mt-1">Conhecimento em automação e instrumentação</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-white font-semibold text-sm">Santo André - SP</p>
+                <p class="text-steel-400 text-xs mt-1">Atendimento em toda região do ABC</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual -->
+        <div class="animate-on-scroll">
+          <!-- SUBSTITUIR-IMAGEM: Imagem institucional da empresa ou ambiente industrial -->
+          <div class="relative">
+            <div class="absolute -inset-4 bg-gradient-to-br from-navy-800/15 to-accent-500/5 rounded-2xl blur-xl"></div>
+            <div class="relative bg-navy-900 border border-navy-700 rounded-2xl p-8 overflow-hidden">
+              <div class="grid grid-cols-2 gap-4">
+                <div class="bg-navy-800 rounded-xl p-6 border border-navy-700 text-center">
+                  <svg class="w-10 h-10 text-accent-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                  <p class="text-white font-bold text-sm">Automação</p>
+                  <p class="text-steel-400 text-xs mt-1">Industrial</p>
+                </div>
+                <div class="bg-navy-800 rounded-xl p-6 border border-navy-700 text-center">
+                  <svg class="w-10 h-10 text-accent-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                  <p class="text-white font-bold text-sm">Medição</p>
+                  <p class="text-steel-400 text-xs mt-1">& Controle</p>
+                </div>
+                <div class="bg-navy-800 rounded-xl p-6 border border-navy-700 text-center">
+                  <svg class="w-10 h-10 text-accent-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                  <p class="text-white font-bold text-sm">Proteção</p>
+                  <p class="text-steel-400 text-xs mt-1">Elétrica</p>
+                </div>
+                <div class="bg-navy-800 rounded-xl p-6 border border-navy-700 text-center">
+                  <svg class="w-10 h-10 text-accent-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                  <p class="text-white font-bold text-sm">Análise</p>
+                  <p class="text-steel-400 text-xs mt-1">& Monitoramento</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PRODUTOS E SOLUÇÕES
+       ============================================================ -->
+  <section id="produtos" class="py-24 bg-navy-900/50 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 animate-on-scroll">
+        <p class="text-accent-400 text-sm font-semibold uppercase tracking-wider mb-3">Produtos &amp; Soluções</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Equipamentos para Automação e Instrumentação Industrial</h2>
+        <p class="text-steel-300 max-w-2xl mx-auto">Fornecemos uma linha completa de equipamentos para medição, controle, proteção elétrica e monitoramento de processos industriais.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card 1: Inversores -->
+        <div class="product-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 cursor-default">
+          <div class="w-12 h-12 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Inversores de Frequência</h3>
+          <p class="text-steel-400 text-sm leading-relaxed">Controle preciso de velocidade e torque de motores elétricos. Soluções para partida suave, economia de energia e otimização de processos industriais.</p>
+        </div>
+
+        <!-- Card 2: Transmissores -->
+        <div class="product-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 cursor-default">
+          <div class="w-12 h-12 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Transmissores Industriais</h3>
+          <p class="text-steel-400 text-sm leading-relaxed">Transmissores de vazão, pressão, nível, pH e temperatura para medição precisa de variáveis de processo em aplicações industriais.</p>
+        </div>
+
+        <!-- Card 3: Analisadores -->
+        <div class="product-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 cursor-default">
+          <div class="w-12 h-12 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Analisadores</h3>
+          <p class="text-steel-400 text-sm leading-relaxed">Analisadores de gases, pH e condutividade em líquidos para monitoramento contínuo de qualidade e conformidade em processos industriais.</p>
+        </div>
+
+        <!-- Card 4: Relés -->
+        <div class="product-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 cursor-default">
+          <div class="w-12 h-12 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Relés Industriais</h3>
+          <p class="text-steel-400 text-sm leading-relaxed">Relés para controle, proteção e automação de circuitos industriais. Soluções confiáveis para comando, sinalização e intertravamento.</p>
+        </div>
+
+        <!-- Card 5: Disjuntores e Contatores -->
+        <div class="product-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 cursor-default">
+          <div class="w-12 h-12 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Disjuntores &amp; Contatores</h3>
+          <p class="text-steel-400 text-sm leading-relaxed">Proteção elétrica e manobra de cargas industriais. Disjuntores e contatores para painéis elétricos, CCMs e aplicações de potência.</p>
+        </div>
+
+        <!-- Card 6: Soluções Integradas -->
+        <div class="product-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 cursor-default">
+          <div class="w-12 h-12 rounded-lg bg-navy-800 border border-navy-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">Soluções para Processos</h3>
+          <p class="text-steel-400 text-sm leading-relaxed">Equipamentos completos para automação de máquinas, instrumentação de processo, controle de variáveis e integração industrial.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       DIFERENCIAIS
+       ============================================================ -->
+  <section id="diferenciais" class="py-24 bg-navy-950 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 animate-on-scroll">
+        <p class="text-accent-400 text-sm font-semibold uppercase tracking-wider mb-3">Por Que a Delfos Supply</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Diferenciais que fazem a diferença na sua operação</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="animate-on-scroll text-center p-6">
+          <div class="w-14 h-14 rounded-full bg-navy-800 border border-navy-700 flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </div>
+          <h3 class="text-white font-bold mb-2">Atendimento Técnico</h3>
+          <p class="text-steel-400 text-sm">Suporte especializado para seleção e especificação de equipamentos industriais.</p>
+        </div>
+        <div class="animate-on-scroll text-center p-6">
+          <div class="w-14 h-14 rounded-full bg-navy-800 border border-navy-700 flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-white font-bold mb-2">Fornecimento Industrial</h3>
+          <p class="text-steel-400 text-sm">Equipamentos de fabricantes reconhecidos no mercado de automação e instrumentação.</p>
+        </div>
+        <div class="animate-on-scroll text-center p-6">
+          <div class="w-14 h-14 rounded-full bg-navy-800 border border-navy-700 flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-white font-bold mb-2">Precisão &amp; Qualidade</h3>
+          <p class="text-steel-400 text-sm">Foco em desempenho, durabilidade e conformidade com normas técnicas do setor.</p>
+        </div>
+        <div class="animate-on-scroll text-center p-6">
+          <div class="w-14 h-14 rounded-full bg-navy-800 border border-navy-700 flex items-center justify-center mx-auto mb-4">
+            <svg class="w-7 h-7 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          </div>
+          <h3 class="text-white font-bold mb-2">Suporte Comercial</h3>
+          <p class="text-steel-400 text-sm">Equipe preparada para atender demandas de engenharia, manutenção e compras técnicas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SETORES / APLICAÇÕES
+       ============================================================ -->
+  <section id="setores" class="py-24 bg-navy-900/50 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 animate-on-scroll">
+        <p class="text-accent-400 text-sm font-semibold uppercase tracking-wider mb-3">Aplicações</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Setores e Aplicações Industriais</h2>
+        <p class="text-steel-300 max-w-2xl mx-auto">Nossos equipamentos atendem diversas aplicações industriais, garantindo performance e confiabilidade em ambientes críticos.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="sector-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 hover:bg-navy-800/50 transition-colors">
+          <div class="flex items-center gap-4 mb-3">
+            <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <h3 class="text-white font-bold">Processos Industriais</h3>
+          </div>
+          <p class="text-steel-400 text-sm">Equipamentos para controle de variáveis em processos contínuos e batelada, com medição e monitoramento em tempo real.</p>
+        </div>
+
+        <div class="sector-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 hover:bg-navy-800/50 transition-colors">
+          <div class="flex items-center gap-4 mb-3">
+            <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            </div>
+            <h3 class="text-white font-bold">Controle &amp; Monitoramento</h3>
+          </div>
+          <p class="text-steel-400 text-sm">Transmissores e analisadores para supervisão contínua de pressão, vazão, nível, temperatura, pH e condutividade.</p>
+        </div>
+
+        <div class="sector-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 hover:bg-navy-800/50 transition-colors">
+          <div class="flex items-center gap-4 mb-3">
+            <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h3 class="text-white font-bold">Utilidades Industriais</h3>
+          </div>
+          <p class="text-steel-400 text-sm">Soluções para sistemas de utilidades como ar comprimido, vapor, água de resfriamento, HVAC e tratamento de efluentes.</p>
+        </div>
+
+        <div class="sector-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 hover:bg-navy-800/50 transition-colors">
+          <div class="flex items-center gap-4 mb-3">
+            <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+            </div>
+            <h3 class="text-white font-bold">Painéis Elétricos</h3>
+          </div>
+          <p class="text-steel-400 text-sm">Disjuntores, contatores, relés e inversores para montagem e manutenção de painéis de comando e CCMs.</p>
+        </div>
+
+        <div class="sector-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 hover:bg-navy-800/50 transition-colors">
+          <div class="flex items-center gap-4 mb-3">
+            <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+            </div>
+            <h3 class="text-white font-bold">Instrumentação</h3>
+          </div>
+          <p class="text-steel-400 text-sm">Instrumentação completa para medição, calibração e controle de processos em ambientes industriais exigentes.</p>
+        </div>
+
+        <div class="sector-card animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl p-6 hover:bg-navy-800/50 transition-colors">
+          <div class="flex items-center gap-4 mb-3">
+            <div class="w-10 h-10 rounded-lg bg-accent-500/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <h3 class="text-white font-bold">Automação de Máquinas</h3>
+          </div>
+          <p class="text-steel-400 text-sm">Inversores, relés e componentes para automação de máquinas e equipamentos industriais de produção.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       INDICADORES / CONFIANÇA
+       ============================================================ -->
+  <section class="py-20 bg-navy-950 relative overflow-hidden">
+    <div class="absolute inset-0 hero-pattern opacity-50"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <div class="text-center animate-on-scroll">
+          <p class="text-4xl sm:text-5xl font-bold text-white counter-value" data-target="12">12+</p>
+          <p class="text-steel-400 text-sm mt-2">Categorias de Equipamentos</p>
+          <div class="w-12 h-0.5 bg-gradient-to-r from-accent-500/50 to-transparent mx-auto mt-3"></div>
+        </div>
+        <div class="text-center animate-on-scroll">
+          <p class="text-4xl sm:text-5xl font-bold text-white counter-value">100%</p>
+          <p class="text-steel-400 text-sm mt-2">Foco em Qualidade Industrial</p>
+          <div class="w-12 h-0.5 bg-gradient-to-r from-accent-500/50 to-transparent mx-auto mt-3"></div>
+        </div>
+        <div class="text-center animate-on-scroll">
+          <p class="text-4xl sm:text-5xl font-bold text-accent-400 counter-value">B2B</p>
+          <p class="text-steel-400 text-sm mt-2">Atendimento Técnico Especializado</p>
+          <div class="w-12 h-0.5 bg-gradient-to-r from-accent-500/50 to-transparent mx-auto mt-3"></div>
+        </div>
+        <div class="text-center animate-on-scroll">
+          <p class="text-4xl sm:text-5xl font-bold text-white counter-value">ABC</p>
+          <p class="text-steel-400 text-sm mt-2">Região do ABC Paulista &amp; SP</p>
+          <div class="w-12 h-0.5 bg-gradient-to-r from-accent-500/50 to-transparent mx-auto mt-3"></div>
+        </div>
+      </div>
+
+      <div class="mt-16 text-center animate-on-scroll">
+        <blockquote class="text-xl sm:text-2xl text-steel-200 font-light italic max-w-3xl mx-auto leading-relaxed">
+          "Precisão, confiabilidade e desempenho — os pilares que sustentam cada solução que fornecemos para a indústria."
+        </blockquote>
+        <p class="text-accent-400 text-sm font-semibold mt-4">Delfos Supply</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FAQ
+       ============================================================ -->
+  <section id="faq" class="py-24 bg-navy-900/50">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 animate-on-scroll">
+        <p class="text-accent-400 text-sm font-semibold uppercase tracking-wider mb-3">Perguntas Frequentes</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white">Dúvidas sobre nossos equipamentos e serviços</h2>
+      </div>
+
+      <div class="space-y-3">
+        
+        <div class="animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+            <span class="text-white font-medium pr-4">O que a Delfos Supply fornece?</span>
+            <svg class="faq-icon w-5 h-5 text-accent-400 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer px-5">
+            <p class="text-steel-400 text-sm leading-relaxed pb-5">A Delfos Supply fornece equipamentos de automação industrial, instrumentação e controle para processos industriais, incluindo inversores de frequência, transmissores de pressão, vazão, nível, pH e temperatura, analisadores de gases e condutividade, relés, disjuntores e contatores.</p>
+          </div>
+        </div>
+
+        <div class="animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+            <span class="text-white font-medium pr-4">Vocês trabalham com automação industrial?</span>
+            <svg class="faq-icon w-5 h-5 text-accent-400 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer px-5">
+            <p class="text-steel-400 text-sm leading-relaxed pb-5">Sim. A Delfos Supply é especializada no fornecimento de equipamentos para automação industrial, incluindo inversores de frequência, relés, disjuntores, contatores e soluções para painéis elétricos e controle de processos.</p>
+          </div>
+        </div>
+
+        <div class="animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+            <span class="text-white font-medium pr-4">Vocês fornecem instrumentação para processos?</span>
+            <svg class="faq-icon w-5 h-5 text-accent-400 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer px-5">
+            <p class="text-steel-400 text-sm leading-relaxed pb-5">Sim. Fornecemos transmissores de vazão, pressão, nível, pH e temperatura, além de analisadores de gases, pH e condutividade em líquidos, para medição e monitoramento de processos industriais.</p>
+          </div>
+        </div>
+
+        <div class="animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+            <span class="text-white font-medium pr-4">Quais equipamentos industriais vocês comercializam?</span>
+            <svg class="faq-icon w-5 h-5 text-accent-400 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer px-5">
+            <p class="text-steel-400 text-sm leading-relaxed pb-5">Comercializamos inversores de frequência, relés, disjuntores, contatores, transmissores industriais (vazão, pressão, nível, pH, temperatura), analisadores de gases, pH e condutividade, e demais componentes para automação e proteção elétrica.</p>
+          </div>
+        </div>
+
+        <div class="animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+            <span class="text-white font-medium pr-4">Atendem empresas em Santo André e região?</span>
+            <svg class="faq-icon w-5 h-5 text-accent-400 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer px-5">
+            <p class="text-steel-400 text-sm leading-relaxed pb-5">Sim. Estamos localizados em Santo André - SP e atendemos indústrias em toda a região do ABC Paulista e demais localidades. Nossa equipe está preparada para oferecer suporte técnico e comercial especializado.</p>
+          </div>
+        </div>
+
+        <div class="animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+            <span class="text-white font-medium pr-4">Trabalham com transmissores e analisadores industriais?</span>
+            <svg class="faq-icon w-5 h-5 text-accent-400 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer px-5">
+            <p class="text-steel-400 text-sm leading-relaxed pb-5">Sim. Fornecemos transmissores de vazão, pressão, nível, pH e temperatura, além de analisadores de gases, pH e condutividade em líquidos para aplicações industriais diversas.</p>
+          </div>
+        </div>
+
+        <div class="animate-on-scroll bg-navy-900 border border-navy-700/50 rounded-xl overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+            <span class="text-white font-medium pr-4">Vocês fornecem componentes elétricos industriais?</span>
+            <svg class="faq-icon w-5 h-5 text-accent-400 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer px-5">
+            <p class="text-steel-400 text-sm leading-relaxed pb-5">Sim. Fornecemos disjuntores, contatores, relés e inversores de frequência para proteção elétrica e automação de painéis e processos industriais.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTATO / CTA FINAL
+       ============================================================ -->
+  <section id="contato" class="py-24 bg-navy-950 relative overflow-hidden">
+    <div class="absolute inset-0 hero-pattern"></div>
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-accent-500/5 rounded-full blur-3xl"></div>
+    
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
+      <div class="animate-on-scroll">
+        <p class="text-accent-400 text-sm font-semibold uppercase tracking-wider mb-3">Contato</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Solicite um orçamento técnico</h2>
+        <p class="text-steel-300 max-w-xl mx-auto mb-10">Entre em contato com nossa equipe comercial. Atendemos via WhatsApp com agilidade e orientação técnica para sua demanda industrial.</p>
+      </div>
+
+      <div class="animate-on-scroll grid sm:grid-cols-3 gap-6 mb-12">
+        <div class="bg-navy-900/80 border border-navy-700/50 rounded-xl p-6 text-center">
+          <svg class="w-8 h-8 text-accent-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <p class="text-white font-semibold">Localização</p>
+          <p class="text-steel-400 text-sm mt-1">Santo André - SP</p>
+          <p class="text-steel-500 text-xs mt-0.5">Região do ABC Paulista</p>
+        </div>
+        <div class="bg-navy-900/80 border border-navy-700/50 rounded-xl p-6 text-center">
+          <svg class="w-8 h-8 text-accent-400 mx-auto mb-3" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <p class="text-white font-semibold">WhatsApp</p>
+          <a href="https://wa.me/5511958445344" target="_blank" rel="noopener" class="text-accent-400 text-sm mt-1 hover:underline">(11) 95844-5344</a>
+        </div>
+        <div class="bg-navy-900/80 border border-navy-700/50 rounded-xl p-6 text-center">
+          <svg class="w-8 h-8 text-accent-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <p class="text-white font-semibold">Atendimento</p>
+          <p class="text-steel-400 text-sm mt-1">Seg a Sex</p>
+          <!-- EDITAR: Horário de atendimento -->
+          <p class="text-steel-500 text-xs mt-0.5">Horário comercial</p>
+        </div>
+      </div>
+
+      <div class="animate-on-scroll">
+        <a href="https://wa.me/5511958445344?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20equipamentos%20de%20automa%C3%A7%C3%A3o%20industrial." target="_blank" rel="noopener" class="inline-flex items-center gap-3 bg-accent-500 hover:bg-accent-600 text-white font-bold text-lg px-10 py-4 rounded-xl transition-all shadow-lg shadow-accent-500/15">
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Falar com um Especialista
+        </a>
+        <p class="text-steel-500 text-sm mt-4">Resposta rápida via WhatsApp — atendimento técnico direto.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="bg-navy-950 border-t border-navy-800 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        
+        <!-- Brand -->
+        <div class="sm:col-span-2 lg:col-span-1">
+          <a href="#inicio" class="flex items-center gap-3 mb-4">
+            <img
+              src="data:image/png;base64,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"
+              alt="Delfos Supply"
+              class="h-10 w-auto opacity-90"
+            >
+          </a>
+          <p class="text-steel-400 text-sm leading-relaxed">Fornecimento técnico de equipamentos de automação industrial, instrumentação e controle para a indústria.</p>
+        </div>
+
+        <!-- Navigation -->
+        <div>
+          <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Navegação</h4>
+          <nav class="flex flex-col gap-2">
+            <a href="#inicio" class="text-steel-400 hover:text-white text-sm transition-colors">Início</a>
+            <a href="#sobre" class="text-steel-400 hover:text-white text-sm transition-colors">Sobre</a>
+            <a href="#produtos" class="text-steel-400 hover:text-white text-sm transition-colors">Produtos</a>
+            <a href="#diferenciais" class="text-steel-400 hover:text-white text-sm transition-colors">Diferenciais</a>
+            <a href="#setores" class="text-steel-400 hover:text-white text-sm transition-colors">Setores</a>
+            <a href="#faq" class="text-steel-400 hover:text-white text-sm transition-colors">FAQ</a>
+          </nav>
+        </div>
+
+        <!-- Products -->
+        <div>
+          <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Equipamentos</h4>
+          <nav class="flex flex-col gap-2">
+            <span class="text-steel-400 text-sm">Inversores de Frequência</span>
+            <span class="text-steel-400 text-sm">Transmissores Industriais</span>
+            <span class="text-steel-400 text-sm">Analisadores</span>
+            <span class="text-steel-400 text-sm">Relés Industriais</span>
+            <span class="text-steel-400 text-sm">Disjuntores &amp; Contatores</span>
+          </nav>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Contato</h4>
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span class="text-steel-400 text-sm">Santo André - SP</span>
+            </div>
+            <a href="https://wa.me/5511958445344" target="_blank" rel="noopener" class="flex items-center gap-2 text-steel-400 hover:text-accent-400 text-sm transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              (11) 95844-5344
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="mt-12 pt-8 border-t border-navy-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-steel-500 text-xs">&copy; 2026 Delfos Supply. Todos os direitos reservados.</p>
+        <p class="text-steel-600 text-xs">Automação Industrial &bull; Instrumentação &bull; Controle &bull; Santo André - SP</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       WHATSAPP FLOATING BUTTON — DESATIVADO POR PADRÃO
+       Descomente o bloco abaixo se quiser reativar o botão flutuante.
+       ============================================================
+  <a href="https://wa.me/5511958445344?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20equipamentos%20da%20Delfos%20Supply." target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center shadow-lg shadow-green-500/30 transition-all hover:scale-110" aria-label="Contato via WhatsApp">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  -->
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+       ============================================================ -->
+  <script>
+    // === Header scroll effect ===
+    const header = document.getElementById('main-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('header-scrolled', window.scrollY > 60);
+    });
+
+    // === Mobile menu ===
+    const menuToggle = document.getElementById('menu-toggle');
+    const menuClose = document.getElementById('menu-close');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    menuToggle.addEventListener('click', () => mobileMenu.classList.add('open'));
+    menuClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    });
+
+    // === Scroll animations (Intersection Observer) ===
+    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+    // === FAQ accordion ===
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const answer = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        const isOpen = answer.classList.contains('open');
+        
+        // Close all
+        document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+        document.querySelectorAll('.faq-icon').forEach(i => i.style.transform = 'rotate(0deg)');
+        document.querySelectorAll('.faq-toggle').forEach(b => b.setAttribute('aria-expanded', 'false'));
+        
+        // Toggle current
+        if (!isOpen) {
+          answer.classList.add('open');
+          icon.style.transform = 'rotate(180deg)';
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // === Smooth scroll for anchor links ===
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
